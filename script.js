@@ -20,7 +20,7 @@ const projectsData = [
         date: "Jul 2026 – Sep 2026",
         type: "LIVE PROJECT",
         desc: "Responsive movie discovery platform for searching films, browsing categories, viewing detailed information, and exploring recommendations through a modern cinematic interface.",
-        tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    
         img: "assets/projects/movira.svg",
         liveDemo: "https://bhumika-builds-codes.github.io/movie-recommendation-system/#/login",
         github: "https://github.com/bhumika-builds-codes",
@@ -40,7 +40,7 @@ const projectsData = [
         date: "Feb 2026 – Apr 2026",
         type: "LIVE PROJECT",
         desc: "Database-driven web application for managing books, users, issue/return transactions, availability, and administrative library operations.",
-        tech: ["Java", "JSP", "Servlets", "JDBC", "MySQL", "Bootstrap", "Tomcat", "Docker"],
+        
         img: "assets/projects/library.svg",
         liveDemo: "https://library-digitization-book-circulation.onrender.com/",
         github: "https://github.com/bhumika-builds-codes",
@@ -60,7 +60,6 @@ const projectsData = [
         date: "Aug 2026 – Present",
         type: "RESEARCH PROJECT",
         desc: "Research project focused on using large language models to summarize medical reports and extract important clinical information automatically.",
-        tech: ["Python", "LLM", "NLP", "AI/ML"],
         img: "assets/projects/medical-llm.svg",
         liveDemo: "",
         github: "",
@@ -80,7 +79,6 @@ const projectsData = [
         date: "Jan 2026 – Mar 2026",
         type: "RESEARCH PROJECT",
         desc: "Research project exploring blockchain-based storage for secure, tamper-resistant and verifiable data management.",
-        tech: ["Blockchain", "Security", "Distributed Systems"],
         img: "assets/projects/blockchain.svg",
         liveDemo: "",
         github: "",
@@ -572,9 +570,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         
                         <p class="project-summary">${project.desc}</p>
 
-                        <div class="project-tags-list">
-                            ${project.tech.slice(0, 4).map(t => `<span class="project-tag-pill">${t}</span>`).join('')}
-                        </div>
+                
 
                         <div class="project-card-actions">
                             ${hasDemo ? `
