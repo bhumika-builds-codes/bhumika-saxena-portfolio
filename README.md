@@ -14,8 +14,8 @@ Personal portfolio website for **Bhumika Saxena**, a Computer Science Engineerin
 
 ## Featured Projects
 
-1. **Movira — Movie Exploration Platform** — React.js, Node.js, Express.js, MongoDB
-2. **Library Digitization & Book Circulation Management System** — Java, JSP, Servlets, JDBC, MySQL, Bootstrap, Apache Tomcat, Docker
+1. **Movira — Movie Exploration Platform**
+2. **Library Digitization & Book Circulation Management System** 
 3. **Medical Report Summarization Using LLM** — Research Project
 4. **Blockchain-Based Secure Data Storage System** — Research Project
 
@@ -29,7 +29,7 @@ Chandigarh University · 2023–2027 · CGPA 7.54
 - Email: bhumikasaxena24112005@gmail.com
 - Phone: +91-9369054738
 - LinkedIn: https://www.linkedin.com/in/bhumikasaxena24112005
-- GitHub: https://github.com/saxy1973](https://github.com/bhumika-builds-codes
+- GitHub: https://github.com/bhumika-builds-codes
 
 ## Run locally
 
